@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "gpt-image-prompting",
+  "displayName": "GPT Image Prompting",
+  "version": "0.1.0",
+  "description": "Create, rewrite, and troubleshoot production-ready prompts for OpenAI GPT Image generation and editing models.",
+  "author": {
+    "name": "Image Prompts contributors"
+  },
+  "license": "WTFPL",
+  "keywords": [
+    "openai",
+    "gpt-image",
+    "image-generation",
+    "image-editing",
+    "prompting"
+  ],
+  "skills": "./skills/"
+}

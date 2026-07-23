@@ -1,0 +1,16 @@
+{
+  "name": "image-prompts",
+  "description": "Prompt-authoring tools for image generation and editing.",
+  "owner": {
+    "name": "Image Prompts contributors"
+  },
+  "plugins": [
+    {
+      "name": "gpt-image-prompting",
+      "source": "./plugins/gpt-image-prompting",
+      "description": "Create, rewrite, and troubleshoot production-ready prompts for OpenAI GPT Image generation and editing models.",
+      "license": "WTFPL",
+      "category": "Productivity"
+    }
+  ]
+}

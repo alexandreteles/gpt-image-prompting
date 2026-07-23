@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt GPT Image Models"
+  short_description: "Build precise GPT Image prompts"
+  default_prompt: "Use $gpt-image-prompting to turn my image request into a precise generation or editing prompt."
