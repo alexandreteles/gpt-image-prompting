@@ -26,12 +26,10 @@ Generate this image from my description. Use the skill to construct the prompt f
 
 ## Install as a plugin
 
-Replace `OWNER/REPOSITORY` with this repository's GitHub slug after publishing.
-
 ### Codex
 
 ```bash
-codex plugin marketplace add OWNER/REPOSITORY
+codex plugin marketplace add alexandreteles/gpt-image-prompting
 codex plugin add gpt-image-prompting@image-prompts
 ```
 
@@ -40,7 +38,7 @@ Invoke the skill as `$gpt-image-prompting`, or describe an image-prompting task 
 ### Claude Code
 
 ```bash
-claude plugin marketplace add OWNER/REPOSITORY
+claude plugin marketplace add alexandreteles/gpt-image-prompting
 claude plugin install gpt-image-prompting@image-prompts
 ```
 
